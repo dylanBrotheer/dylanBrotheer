@@ -46,6 +46,7 @@
     <Compile Include="Downloader.cs" />
     <Compile Include="DownloadUrlResolver.cs" />
     <Compile Include="FlvFile.cs" />
+    <Compile Include="HttpHelper.cs" />
     <Compile Include="IAudioExtractor.cs" />
     <Compile Include="Mp3AudioExtractor.cs" />
     <Compile Include="ProgressEventArgs.cs" />
